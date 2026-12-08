@@ -38,6 +38,7 @@ media library or someone's personal drive.
 brand-assets/
 ├── README.md              ← you are here
 ├── BRAND-GUIDELINES.md    ← how to use (and not use) the marks
+├── raster/                ← the stacked logo with a clear ground, navy and white, at 1024, 256 and 64 px (below)
 └── legacy/                ← placeholder files collected so far (see below)
 ```
 
@@ -52,6 +53,20 @@ vectors/        .svg / .pdf / .ai / .eps master files
 raster/         .png (transparent) and .jpg exports at standard sizes
 ```
 
+## 🗂️ The stacked logo with a clear ground (`raster/`)
+
+For small places: the foot of a printed page, a slide, an icon. Each is the fellowship's own stacked logo from
+`legacy/`, cut to the logo with a small margin and made square, then scaled. Nothing was redrawn or recoloured: the
+navy and the white are the legacy files' own, and the ground around them was already clear.
+
+| File | From | For |
+|---|---|---|
+| `raster/pir-stacked-navy-clear-1024.png`, `-256.png`, `-64.png` | `legacy/PIR_B.png` (navy) | light grounds and printed pages |
+| `raster/pir-stacked-white-clear-1024.png`, `-256.png`, `-64.png` | `legacy/PIR_A.png` (white) | dark grounds |
+
+Made on 2026-12-08 by a helper (Alfred · ClaudeCodeCLI · Anthropic [Opus-5.5]) for the friend who looks after these
+pages, with Pillow. They are exports, not masters: the clean SVGs on the roadmap replace them.
+
 ## 🗂️ Legacy placeholders (`legacy/`)
 
 These were gathered from older sources so nothing gets lost. They aren't final masters.
@@ -61,7 +76,7 @@ These were gathered from older sources so nothing gets lost. They aren't final m
 | `PIR_B.png` | ✅ Stacked logo: eye-in-diamond icon over **PIR**, navy on white |
 | `1000083345.png` | ✅ Stacked logo, **white** version (for dark backgrounds) |
 | `1000083353.png` | ✅ Full wordmark: icon over **PSYCHEDELICS in RECOVERY**, navy |
-| `PIR_A.png` | ⏳ Appears white or transparent; likely a white stacked logo |
+| `PIR_A.png` | ✅ Stacked logo, **white** on a clear ground: the same shape as `PIR_B.png` (checked 2026-12-08) |
 | `PIR_A.jpg`, `PIR_B.jpg`, `PIR_C.*`, `PIR_D.*` | ⏳ Variants to catalog |
 | `1000083346.png`, `1000083349–1000083352.jpg` | ⏳ Variants to catalog |
 
