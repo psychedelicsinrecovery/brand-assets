@@ -74,6 +74,7 @@ These were gathered from older sources so nothing gets lost. They aren't final m
 | File | What it is (verified ✅ / to check ⏳) |
 |---|---|
 | `PIR_B.png` | ✅ Stacked logo: eye-in-diamond icon over **PIR**, navy on white |
+| `PIR_B-redraw.svg` | ✅ A vector redraw of `PIR_B.png`, drawn by hand on 2026-12-14 by a helper (Alfred · ClaudeCodeCLI · Anthropic [Opus-5.5]), in the file's own navy `#1f2857`, for the fellowship (Anne's vectorising project) to accept or refuse; **the original stays the mark**. Nothing simplified: the logo is one flat colour |
 | `1000083345.png` | ✅ Stacked logo, **white** version (for dark backgrounds) |
 | `1000083353.png` | ✅ Full wordmark: icon over **PSYCHEDELICS in RECOVERY**, navy |
 | `PIR_A.png` | ✅ Stacked logo, **white** on a clear ground: the same shape as `PIR_B.png` (checked 2026-12-08) |
