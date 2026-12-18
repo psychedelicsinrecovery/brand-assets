@@ -39,6 +39,7 @@ brand-assets/
 ├── README.md              ← you are here
 ├── BRAND-GUIDELINES.md    ← how to use (and not use) the marks
 ├── raster/                ← the stacked logo with a clear ground, navy and white, at 1024, 256 and 64 px (below)
+├── convention-2026-recordings/ ← artwork for the recordings' cards and thumbnails, with its PROVENANCE.md
 └── legacy/                ← placeholder files collected so far (see below)
 ```
 
